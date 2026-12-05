@@ -95,13 +95,13 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install 
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
-2. Copy and paste br.delay.swarm.abs.1.4.maxpat inside of the same folder as the Max patch you are using. To try it first, copy _br.delay.swarm.example.1.4.maxpat too. 
+2. Copy br.delay.swarm.abs.1.4.maxpat into the same folder as the Max patch you are using. To try it first, copy _br.delay.swarm.example.1.4.maxpat too. 
 
 3. Also, copy and paste the file called br.delay.swarm.abs.poly.1.4.maxpat into the same folder. If this file is already there, then there is no reason to copy and paste it. **The abstraction will not work without this file.**     
 
-4. To use the built-in controls, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select the br.delay.swarm.abs.1.4.maxpat located within the same folder as your project. Size the bpatcher to 628 x 169 to show all of the controls. No argument is needed -- every instance creates its own internal buffer, so you can use as many as you like side by side.
+4. To use the built-in controls, create a bpatcher object. Then, open its Inspector, select "choose" next to "Patcher File" and select the br.delay.swarm.abs.1.4.maxpat located within the same folder as your project. Size the bpatcher to 628 x 169 to show all of the controls. No argument is needed -- every instance creates its own internal buffer, so you can use as many as you like side by side.
 
 5. Alternatively, create an object called br.delay.swarm.abs.1.4 (for example: [br.delay.swarm.abs.1.4], do not include brackets) and control it through its inlets (see below).
 
