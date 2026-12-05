@@ -21,7 +21,7 @@ These files were created with Max 9.
 [What's New in 1.2](#whats-new-in-12)  
 [What's New in 1.1](#whats-new-in-11)  
 [About](#About)   
-[Ableton Max for Live Device](https://github.com/guaguanco127/br.delay.swarm/tree/main/Ableton%20Max%20For%20Live) To use inside of Ableton Suite   
+[Ableton Max for Live Device](https://github.com/guaguanco127/br.delay.swarm/tree/main/Ableton%20Max%20For%20Live) To use inside Ableton Live Suite   
 [Max/MSP Abstraction](https://github.com/guaguanco127/br.delay.swarm/tree/main/MaxMSP%20Abstraction) To use as an abstraction within Max/MSP   
 
 
@@ -53,7 +53,7 @@ These files were created with Max 9.
 
 ## <a name="About"></a>About
 
-This is a patch//device built in Max/MSP for spacious, ever-changing delays on a stereo signal. Up to 12 delay voices read from one shared 12-second recording of the input. Every voice keeps jumping ("skipping") to a new random delay time within your chosen range, crossfading each jump so it never clicks, and each voice has its own filter, amplitude and panning movement at randomly chosen speeds. The result is a swarm of echoes that keeps rearranging itself around what you play.
+This is a patch/device built in Max/MSP for spacious, ever-changing delays on a stereo signal. Up to 12 delay voices read from one shared 12-second recording of the input. Every voice keeps jumping ("skipping") to a new random delay time within your chosen range, crossfading each jump so it never clicks, and each voice has its own filter, amplitude and panning movement at randomly chosen speeds. The result is a swarm of echoes that keeps rearranging itself around what you play.
 
 ### Delay
 
